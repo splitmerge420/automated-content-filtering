@@ -1,0 +1,1 @@
+# Automated Content Filtering\n\nAutomated Content Filtering - Evidence-based systemic critique.\n\nKeywords: automated, content, filtering\n\nView full investigation: https://ai-labor-truth.manus.space
